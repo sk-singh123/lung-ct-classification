@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lungct"
+version = "1.0.0"
+description = "Explainable lung CT classification: a reproducible CNN vs ResNet18 vs DenseNet121 comparison with Grad-CAM. Educational, not a medical device."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shubham Singh" }]
+keywords = ["deep-learning", "medical-imaging", "pytorch", "grad-cam", "explainable-ai", "image-classification"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# torch / torchvision are installed separately so you can pick the CPU or the
+# CUDA build that matches your machine (see README and https://pytorch.org).
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.2,<3",
+  "scikit-learn>=1.5,<2",
+  "Pillow>=10.4,<13",
+  "plotly>=5.24,<7",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40,<2"]
+serve = ["fastapi>=0.110", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9"]
+onnx = ["onnx>=1.16", "onnxruntime>=1.18"]
+dev = [
+  "pytest>=8,<10",
+  "ruff>=0.6",
+  "matplotlib>=3.8",
+  "streamlit>=1.40,<2",
+]
+
+[project.scripts]
+lungct = "lungct.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/sk-singh123/lung-ct-classification"
+
+[tool.setuptools]
+packages = ["lungct"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+# Lint for correctness (pyflakes) and import order; formatting style is left to ruff format.
+select = ["F", "I"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+# Scripts intentionally set sys.path / env before importing the package.
+"scripts/*.py" = ["E402"]
+"lungct/train.py" = ["E402"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

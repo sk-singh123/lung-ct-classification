@@ -1,0 +1,19 @@
+{
+  "data_root": "E:/Projects/Lung_CT_Classificiation/Dataset",
+  "artifacts": "artifacts",
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 8,
+  "epochs": 30,
+  "patience": 7,
+  "learning_rate": 0.0003,
+  "backbone_lr_factor": 0.1,
+  "weight_decay": 0.0001,
+  "workers": 0,
+  "amp": true,
+  "bootstrap_repeats": 1000,
+  "latency_warmup": 10,
+  "latency_runs": 50,
+  "near_duplicate_hamming": 4,
+  "class_folders": {"normal cases": "normal", "benign cases": "benign", "bengin cases": "benign", "malignant cases": "malignant", "normal": "normal", "benign": "benign", "malignant": "malignant"}
+}

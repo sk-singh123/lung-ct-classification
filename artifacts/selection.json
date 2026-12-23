@@ -1,0 +1,48 @@
+{
+  "preferred_model": "densenet121",
+  "rule": "Highest validation macro F1; exact ties resolved by smaller parameter count. No test metrics used.",
+  "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+  "validation_results": [
+    {
+      "model": "cnn",
+      "best_val_macro_f1": 0.564935064935065,
+      "training_seconds": 90.06621660000019,
+      "parameters": 23779,
+      "checkpoint_bytes": 99363,
+      "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+      "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+      "device": "cpu",
+      "hardware": "CPU",
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "model": "resnet18",
+      "best_val_macro_f1": 0.5888888888888889,
+      "training_seconds": 406.2611470000011,
+      "parameters": 11178051,
+      "checkpoint_bytes": 44783947,
+      "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+      "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+      "device": "cpu",
+      "hardware": "CPU",
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "model": "densenet121",
+      "best_val_macro_f1": 0.663060468942822,
+      "training_seconds": 950.2922676000017,
+      "parameters": 6956931,
+      "checkpoint_bytes": 28382714,
+      "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+      "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+      "device": "cpu",
+      "hardware": "CPU",
+      "torch": "2.7.1+cpu"
+    }
+  ],
+  "checkpoint_hashes": {
+    "cnn": "fc3abce0a15f793664ef074bf8c4036ecd886b72d26626855c184319039d5fa4",
+    "resnet18": "2aeaafe7c7c0c2e5096f6d92d707c66c832b3ec392d2f189b5c3d76f2235ac3d",
+    "densenet121": "b5fa1f8141713a8b9c6a0be99cf5cfd28d6189911bc7edbf01f3e3ff99a4227e"
+  }
+}

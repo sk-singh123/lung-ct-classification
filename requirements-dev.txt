@@ -1,0 +1,2 @@
+# Dev/test tools. Install torch/torchvision separately for your platform.
+-e .[dev,serve,onnx]

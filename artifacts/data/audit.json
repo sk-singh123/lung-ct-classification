@@ -1,0 +1,78 @@
+{
+  "root": "E:\\Projects\\Lung_CT_Classificiation\\Dataset",
+  "file_types": {
+    ".jpg": 1097,
+    ".txt": 1
+  },
+  "class_counts": {
+    "malignant": 561,
+    "normal": 416,
+    "benign": 120
+  },
+  "readable_images": 1097,
+  "published_images": 1190,
+  "difference_from_published": -93,
+  "count_explanation": "Observed files may differ by distribution/version. Review ignored and unreadable files; cause is unverified, not inferred.",
+  "unreadable": [],
+  "ignored": [
+    "The IQ-OTHNCCD lung cancer dataset/IQ-OTH_NCCD lung cancer dataset.txt"
+  ],
+  "byte_duplicates": 43,
+  "pixel_duplicates": 43,
+  "near_duplicate_pairs": 4978,
+  "patient_ids_complete": false,
+  "known_patients": 0,
+  "patient_provenance": null,
+  "patient_id_investigation": "Only externally verified mappings accepted. Filename enumeration and visual similarity cannot establish patient identity.",
+  "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+  "dimensions": [
+    {
+      "width": 506,
+      "height": 331,
+      "count": 1
+    },
+    {
+      "width": 511,
+      "height": 404,
+      "count": 1
+    },
+    {
+      "width": 512,
+      "height": 512,
+      "count": 1036
+    },
+    {
+      "width": 623,
+      "height": 512,
+      "count": 31
+    },
+    {
+      "width": 801,
+      "height": 512,
+      "count": 28
+    }
+  ],
+  "split_counts": {
+    "test": {
+      "benign": 15,
+      "malignant": 82,
+      "normal": 48
+    },
+    "train": {
+      "benign": 72,
+      "malignant": 383,
+      "normal": 308
+    },
+    "val": {
+      "benign": 15,
+      "malignant": 82,
+      "normal": 49
+    }
+  },
+  "split_fractions": {
+    "train": 0.7239089184060721,
+    "val": 0.13851992409867173,
+    "test": 0.13757115749525617
+  },
+  "split_rationale": "Approximate 70/15/15 optimized by class counts. Indivisible patient/duplicate components and deduplication may force deviations. No model results used. Near-duplicate links are heuristic and can over-group."
+}

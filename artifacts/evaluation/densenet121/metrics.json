@@ -1,0 +1,93 @@
+{
+  "accuracy": 0.8344827586206897,
+  "macro_precision": 0.7634057207112236,
+  "macro_recall": 0.7569444444444443,
+  "macro_f1": 0.7501735121247317,
+  "per_class": {
+    "normal": {
+      "precision": 0.8529411764705882,
+      "recall": 0.6041666666666666,
+      "f1-score": 0.7073170731707317,
+      "support": 48.0
+    },
+    "benign": {
+      "precision": 0.5555555555555556,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6060606060606061,
+      "support": 15.0
+    },
+    "malignant": {
+      "precision": 0.8817204301075269,
+      "recall": 1.0,
+      "f1-score": 0.9371428571428572,
+      "support": 82.0
+    },
+    "accuracy": 0.8344827586206897,
+    "macro avg": {
+      "precision": 0.7634057207112236,
+      "recall": 0.7569444444444443,
+      "f1-score": 0.7501735121247317,
+      "support": 145.0
+    },
+    "weighted avg": {
+      "precision": 0.8384523108464742,
+      "recall": 0.8344827586206897,
+      "f1-score": 0.8268127095780587,
+      "support": 145.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      29,
+      8,
+      11
+    ],
+    [
+      5,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      82
+    ]
+  ],
+  "ovr_auc": {
+    "normal": 0.8990549828178694,
+    "benign": 0.9189743589743589,
+    "malignant": 0.9727061556329849
+  },
+  "metric_unit": "slice (deduplicated)",
+  "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+  "patient_cluster_ci": {
+    "status": "Unavailable: reliable patient IDs are missing; no independent-slice confidence interval substituted."
+  },
+  "checkpoint_sha256": "b5fa1f8141713a8b9c6a0be99cf5cfd28d6189911bc7edbf01f3e3ff99a4227e",
+  "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+  "latency": {
+    "batch_size": 1,
+    "precision": "FP32",
+    "warmup": 10,
+    "runs": 50,
+    "model_ms_median": 90.48914999948465,
+    "model_ms_p95": 103.91441000028863,
+    "preprocessing_ms_median": 4.664250000132597,
+    "excludes": "host-to-device transfer; model timing excludes preprocessing",
+    "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "device": "cpu",
+    "torch": "2.7.1+cpu"
+  },
+  "training": {
+    "model": "densenet121",
+    "best_val_macro_f1": 0.663060468942822,
+    "training_seconds": 950.2922676000017,
+    "parameters": 6956931,
+    "checkpoint_bytes": 28382714,
+    "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+    "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+    "device": "cpu",
+    "hardware": "CPU",
+    "torch": "2.7.1+cpu"
+  }
+}

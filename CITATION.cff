@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Explainable Lung CT Classification: CNN vs ResNet18 vs DenseNet121"
+authors:
+  - family-names: Singh
+    given-names: Shubham
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/sk-singh123/lung-ct-classification"
+keywords:
+  - deep learning
+  - medical imaging
+  - explainable AI
+  - grad-cam
+  - pytorch

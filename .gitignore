@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Model weights — large binaries, share via releases/checksums, not git
+*.pt
+*.pth
+*.onnx
+
+# Generated interactive HTML (large; GitHub can't render it; regenerate locally)
+artifacts/**/*.html
+
+# Large per-file tables that contain local absolute paths (regenerate with `prepare`)
+artifacts/data/manifest.csv
+artifacts/data/inventory.csv
+artifacts/data/near_duplicates.csv
+artifacts/data/metadata_audit.json
+artifacts/evaluation/**/predictions.csv
+
+# Dataset and archives (keep these out of the repo)
+Dataset/
+*.zip
+
+# Machine-specific / packaging leftovers
+PACKAGE_MANIFEST.json
+Launch-Verified-App.ps1
+docs/test-log.txt
+
+# Uploads / scratch
+uploads/

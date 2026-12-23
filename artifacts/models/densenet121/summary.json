@@ -1,0 +1,12 @@
+{
+  "model": "densenet121",
+  "best_val_macro_f1": 0.663060468942822,
+  "training_seconds": 950.2922676000017,
+  "parameters": 6956931,
+  "checkpoint_bytes": 28382714,
+  "manifest_sha256": "fe0aed8304059cf39e071dbacf81b87187d79be21243ccb322198791e1cd4a07",
+  "protocol": "EXPLORATORY image-level; unseen-patient performance cannot be claimed",
+  "device": "cpu",
+  "hardware": "CPU",
+  "torch": "2.7.1+cpu"
+}
